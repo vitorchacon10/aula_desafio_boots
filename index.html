@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <title>Loja Ponte Preta</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <header class="navbar navbar-dark bg-dark fixed-top shadow-sm px-3">
+        <span class="navbar-brand mb-0 h5">Loja de Esportes</span>
+        <div class="photo_profile d-flex align-items-center justify-content-center bg-white rounded-circle">
+            <img src="https://img.freepik.com/vetores-gratis/modelo-de-logotipo-de-esporte-com-formas-abstratas_23-2148228933.jpg?semt=ais_hybrid&w=740&q=80" alt="avatar" class="rounded-circle me-3" style="width: 80px; height: 80px;">
+        </div>
+    </header>
+ 
+    <main class="container-fluid mt-5 pt-4">
+        <div class="row">
+            <aside class="col-12 col-md-3 col-lg-2 sidebar text-white p-3 bg-dark">
+                <nav class="nav flex-column nav-pills gap-2">
+                    <a class="nav-link text-white bg-transparent" href="#home">Início</a>
+                    <a class="nav-link text-white bg-transparent" href="#Produtos">Produtos</a>
+                    <a class="nav-link text-white bg-transparent" href="#Carrinho" id="carrinhoLink">Meu Carrinho (0)</a>
+                    <a class="nav-link text-white bg-transparent" href="#Sobre">Sobre a Loja</a>
+                </nav>
+            </aside>
+ 
+            <section class="col-12 col-md-9 col-lg-10 pt-3 pb-5">
+                <h1 class="h4 fw-semibold">Bem-vindo à loja Smart </h1>
+                <p class="text-muted">Aqui você encontra produtos oficiais de esporte camisas, acessórios e muito mais!</p>
+ 
+                <section id="Produtos" class="card shadow-sm mb-4">
+                    <div class="card-body">
+                        <h3 class="h5 fw-semibold mb-3">Produtos Oficiais</h3>
+                        <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+                            <!-- Produto 1 -->
+                            <div class="col">
+                                <div class="card h-100">
+                                    <img src="https://images.tcdn.com.br/img/img_prod/671591/chuteira_campo_explore_solado_pvc_bicolor_pt_br_07001_15499_variacao_99027_2_ee681fbdb5d0c2c49829b0e0bea147c1.jpg"card-img-top" alt="Chuteira">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Chuteira amarela Maradona </h5>
+                                        <p class="card-text">R$ 299,99</p>
+                                        <button class="btn btn-primary" onclick="adicionarAoCarrinho(299.99)">Adicionar ao Carrinho</button>
+                                    </div>
+                                </div>
+                            </div>
+ 
+                            <!-- Produto 2 -->
+                            <div class="col">
+                                <div class="card h-100">
+                                    <img src="https://verdebrancomania.com.br/wp-content/uploads/2022/09/086019790-1200x1454.png"card-img-top" alt="Camiseta Palmeiras oficial">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Camiseta Palmeiras oficial</h5>
+                                        <p class="card-text">R$ 599,99</p>
+                                        <button class="btn btn-primary" onclick="adicionarAoCarrinho(599.99)">Adicionar ao Carrinho</button>
+                                    </div>
+                                </div>
+                            </div>
+ 
+                            <!-- Produto 3 -->
+                            <div class="col">
+                                <div class="card h-100">
+                                    <img src="https://images.tcdn.com.br/img/img_prod/811308/chinelo_havaianas_flamengo_torcida_6953_1_179380ec4ff08553a4309efd99b26816.jpg"card-img-top" alt="Chinelo">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Chinelo do Flamengo</h5>
+                                        <p class="card-text">R$ 80,00</p>
+                                        <button class="btn btn-primary" onclick="adicionarAoCarrinho(80.00)">Adicionar ao Carrinho</button>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col">
+                                <div class="card h-100">
+                                    <img src="https://www.pistaecampo.com.br/media/catalog/product/cache/8707f1ee35bea7704420a99b1b71b952/b/o/bola_lider_n4_amarelo.jpg"card-img-top" alt="Bola">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Bola de futebol</h5>
+                                        <p class="card-text">R$ 99,99</p>
+                                        <button class="btn btn-primary" onclick="adicionarAoCarrinho(99.99)">Adicionar ao Carrinho</button>
+                                    </div>
+                                </div>
+                            </div>
+                         <div class="col">
+                                <div class="card h-100">
+                                    <img src=https://imgcentauro-a.akamaihd.net/1200x1200/51943901A2.jpg class="card-img-top" alt="Caneleira">
+                                    <div class="card-body">
+                                        <h5 class="card-title">Caneleira Nike para futebol</h5>
+                                        <p class="card-text">R$  120,00</p>
+                                        <button class="btn btn-primary" onclick="adicionarAoCarrinho(120.00)">Adicionar ao Carrinho</button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+ 
+                       
+                        </div>
+                    </div>
+                </section>
+ 
+                <section id="Sobre" class="card shadow-sm mb-4">
+                    <div class="card-body">
+                        <h3 class="h5 fw-semibold">Sobre a Nossa Loja</h3>
+                        <p class="text-muted">Bem-vindo à Smart , o seu destino ideal para tudo relacionado ao esporte! Somos uma loja especializada em oferecer produtos de alta qualidade para atletas, praticantes de atividades físicas e entusiastas do esporte. Aqui, você encontra desde equipamentos e acessórios para as mais diversas modalidades, até roupas e calçados com a mais alta tecnologia e conforto.
+
+Nosso objetivo é proporcionar a você tudo o que precisa para melhorar seu desempenho, seja no treino, na competição ou em atividades do dia a dia. Trabalhamos com marcas renomadas, oferecendo uma vasta gama de produtos que atendem às necessidades de iniciantes e profissionais.
+                    </div>
+                </section>
+ 
+                <!-- Carrinho e Finalizar Compra -->
+                <div id="Carrinho">
+                    <h4 class="fw-semibold">Carrinho</h4>
+                    <ul id="itensCarrinho">
+                        <!-- Itens do Carrinho irão aparecer aqui -->
+                    </ul>
+                    <p id="totalCarrinho">Total: R$ 0,00</p>
+                    <button class="btn btn-success" onclick="finalizarCompra()">Finalizar Compra</button>
+                </div>
+            </section>
+        </div>
+    </main>
+ 
+    <script>
+        let carrinho = [];
+        let total = 0;
+ 
+        // Função para adicionar ao carrinho
+        function adicionarAoCarrinho(preco) {
+            carrinho.push(preco);
+            total += preco;
+ 
+            // Atualiza a quantidade no link do carrinho
+            document.getElementById("carrinhoLink").innerText = "Meu Carrinho (" + carrinho.length + ")";
+ 
+            // Atualiza o total do carrinho
+            document.getElementById("totalCarrinho").innerText = "Total: R$ " + total.toFixed(2);
+ 
+            // Exibe os itens no carrinho
+            let listaCarrinho = document.getElementById("itensCarrinho");
+            listaCarrinho.innerHTML = "";
+            carrinho.forEach((item, index) => {
+                let li = document.createElement("li");
+                li.textContent = "Produto " + (index + 1) + " - R$ " + item.toFixed(2);
+                listaCarrinho.appendChild(li);
+            });
+        }
+ 
+        // Função para finalizar a compra
+        function finalizarCompra() {
+            if (carrinho.length === 0) {
+                alert("Carrinho vazio.");
+            } else {
+                alert("Compra finalizada com sucesso Total: R$ " + total.toFixed(2));
+                carrinho = [];
+                total = 0;
+                document.getElementById("carrinhoLink").innerText = "Meu Carrinho (0)";
+                document.getElementById("totalCarrinho").innerText = "Total: R$ 0,00";
+                document.getElementById("itensCarrinho").innerHTML = "";
+            }
+        }
+    </script>
+</body>
+</html>
